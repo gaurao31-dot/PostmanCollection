@@ -1,0 +1,134 @@
+{
+  "info": {
+    "_postman_id": "859be814-e0f0-47af-a304-81447d09cf58",
+    "name": "Session5_Varibles",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60831295",
+    "_collection_link": "https://go.postman.co/collection/60831295-859be814-e0f0-47af-a304-81447d09cf58?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get_Varible",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/users/2",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "users",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Post_Varible",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"morpheus\",\"job\":\"leader\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}}}/api/users",
+          "host": [
+            "{{url}}}}"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Put_Varibles",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"morpheus\",\r\n  \"job\": \"zion resident\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/users/901",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "users",
+            "901"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Env_QA",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{Global01}}/api/users/2",
+          "host": [
+            "{{Global01}}"
+          ],
+          "path": [
+            "api",
+            "users",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Env_Dev",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url_QA}}/api/users/2",
+          "host": [
+            "{{url_QA}}"
+          ],
+          "path": [
+            "api",
+            "users",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": ""
+    }
+  ]
+}
