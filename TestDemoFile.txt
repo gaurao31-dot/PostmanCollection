@@ -1,0 +1,10 @@
+It is for demo purpose
+
+git remote add origin https://github.com/gaurao31-dot/PostmanCollection.git
+
+To create new branch 
+git checkout -b your_branch_name   ==> just created local
+
+Push the branch to Git hub
+
+git push -u origin  your_branch_name
